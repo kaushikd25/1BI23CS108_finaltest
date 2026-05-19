@@ -2,11 +2,6 @@ pipeline {
     agent any
 
     stages {
-        stage('Clone Repository') {
-            steps {
-                git 'https://github.com/YOUR_USERNAME/Gradle-Jenkins-App.git'
-            }
-        }
 
         stage('Check Gradle Version') {
             steps {
